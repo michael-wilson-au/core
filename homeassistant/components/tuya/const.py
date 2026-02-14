@@ -70,6 +70,7 @@ PLATFORMS = [
     Platform.SWITCH,
     Platform.VACUUM,
     Platform.VALVE,
+    Platform.WATER_HEATER,
 ]
 
 
@@ -817,6 +818,7 @@ class DPCode(StrEnum):
     POSITION = "position"
     POWDER_SET = "powder_set"  # Powder
     POWER = "power"
+    POWER_CONSUMPTION = "power_consumption"  # Power consumption
     POWER_GO = "power_go"
     POWER_TOTAL = "power_total"
     PREHEAT = "preheat"

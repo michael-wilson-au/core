@@ -1,0 +1,105 @@
+{
+  "endpoint": "https://apigw.tuyaeu.com",
+  "mqtt_connected": true,
+  "disabled_by": null,
+  "disabled_polling": false,
+  "name": "Sanden Hot Water Heat Pump",
+  "category": "rs",
+  "product_id": "sanden_gaus315fqs",
+  "product_name": "GAUS315 FQS",
+  "online": true,
+  "sub": false,
+  "time_zone": "+10:00",
+  "active_time": "2025-01-15T08:00:00+00:00",
+  "create_time": "2025-01-15T08:00:00+00:00",
+  "update_time": "2025-01-15T08:00:00+00:00",
+  "function": {
+    "switch": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "temp_set": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": 40,
+        "max": 75,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "mode": {
+      "type": "Enum",
+      "value": {
+        "range": ["auto", "hot", "manual"]
+      }
+    },
+    "switch_save_energy": {
+      "type": "Boolean",
+      "value": {}
+    }
+  },
+  "status_range": {
+    "switch": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "temp_set": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": 40,
+        "max": 75,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "temp_current": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": 0,
+        "max": 100,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "mode": {
+      "type": "Enum",
+      "value": {
+        "range": ["auto", "hot", "manual"]
+      }
+    },
+    "fault": {
+      "type": "bitmap",
+      "value": {
+        "label": ["sensor_fault", "compressor_fault", "high_temp_fault"]
+      }
+    },
+    "power_consumption": {
+      "type": "Integer",
+      "value": {
+        "unit": "W",
+        "min": 0,
+        "max": 5000,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "switch_save_energy": {
+      "type": "Boolean",
+      "value": {}
+    }
+  },
+  "status": {
+    "switch": true,
+    "temp_set": 60,
+    "temp_current": 55,
+    "mode": "auto",
+    "fault": 0,
+    "power_consumption": 0,
+    "switch_save_energy": false
+  },
+  "set_up": true,
+  "support_local": true
+}

@@ -651,6 +651,13 @@ SWITCHES: dict[DeviceCategory, tuple[SwitchEntityDescription, ...]] = {
             device_class=SwitchDeviceClass.OUTLET,
         ),
     ),
+    DeviceCategory.RS: (
+        SwitchEntityDescription(
+            key=DPCode.SWITCH_SAVE_ENERGY,
+            translation_key="energy_saving",
+            entity_category=EntityCategory.CONFIG,
+        ),
+    ),
     DeviceCategory.SD: (
         SwitchEntityDescription(
             key=DPCode.SWITCH_DISTURB,
