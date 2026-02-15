@@ -92,6 +92,23 @@ NUMBERS: dict[DeviceCategory, tuple[NumberEntityDescription, ...]] = {
             entity_category=EntityCategory.CONFIG,
         ),
     ),
+    DeviceCategory.QT: (
+        NumberEntityDescription(
+            key=DPCode.BOOST_HOURS,
+            translation_key="boost_hours",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        NumberEntityDescription(
+            key=DPCode.BLOCK_OUT_TIME_SET_START,
+            translation_key="block_out_start",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        NumberEntityDescription(
+            key=DPCode.BLOCK_OUT_TIME_SET_END,
+            translation_key="block_out_end",
+            entity_category=EntityCategory.CONFIG,
+        ),
+    ),
     DeviceCategory.FS: (
         NumberEntityDescription(
             key=DPCode.TEMP,

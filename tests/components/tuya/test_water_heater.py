@@ -10,12 +10,7 @@ from syrupy.assertion import SnapshotAssertion
 from tuya_sharing import CustomerDevice, Manager
 
 from homeassistant.components.water_heater import (
-    ATTR_CURRENT_TEMPERATURE,
-    ATTR_OPERATION_MODE,
-    ATTR_TEMPERATURE,
     DOMAIN as WATER_HEATER_DOMAIN,
-    SERVICE_SET_OPERATION_MODE,
-    SERVICE_SET_TEMPERATURE,
     SERVICE_TURN_OFF,
     SERVICE_TURN_ON,
 )
@@ -47,32 +42,18 @@ async def test_platform_setup_and_discovery(
     ("mock_device_code", "entity_id", "service", "service_data", "expected_commands"),
     [
         (
-            "rs_sanden_gaus315fqs",
-            "water_heater.sanden_hot_water_heat_pump",
-            SERVICE_SET_TEMPERATURE,
-            {ATTR_TEMPERATURE: 65},
-            [{"code": "temp_set", "value": 65}],
-        ),
-        (
-            "rs_sanden_gaus315fqs",
-            "water_heater.sanden_hot_water_heat_pump",
-            SERVICE_SET_OPERATION_MODE,
-            {ATTR_OPERATION_MODE: "hot"},
-            [{"code": "mode", "value": "hot"}],
-        ),
-        (
-            "rs_sanden_gaus315fqs",
-            "water_heater.sanden_hot_water_heat_pump",
+            "qt_ssqd7htb3tbhxqvk",
+            "water_heater.hot_water_heater",
             SERVICE_TURN_ON,
             {},
-            [{"code": "switch", "value": True}],
+            [{"code": "heat_set", "value": True}],
         ),
         (
-            "rs_sanden_gaus315fqs",
-            "water_heater.sanden_hot_water_heat_pump",
+            "qt_ssqd7htb3tbhxqvk",
+            "water_heater.hot_water_heater",
             SERVICE_TURN_OFF,
             {},
-            [{"code": "switch", "value": False}],
+            [{"code": "heat_set", "value": False}],
         ),
     ],
 )

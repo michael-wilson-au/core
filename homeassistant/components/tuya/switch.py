@@ -651,6 +651,22 @@ SWITCHES: dict[DeviceCategory, tuple[SwitchEntityDescription, ...]] = {
             device_class=SwitchDeviceClass.OUTLET,
         ),
     ),
+    DeviceCategory.QT: (
+        SwitchEntityDescription(
+            key=DPCode.HEATUP,
+            translation_key="boost",
+        ),
+        SwitchEntityDescription(
+            key=DPCode.MANUAL_AUTO,
+            translation_key="manual_mode",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        SwitchEntityDescription(
+            key=DPCode.AIR_PURGE,
+            translation_key="air_purge",
+            entity_category=EntityCategory.CONFIG,
+        ),
+    ),
     DeviceCategory.RS: (
         SwitchEntityDescription(
             key=DPCode.SWITCH_SAVE_ENERGY,

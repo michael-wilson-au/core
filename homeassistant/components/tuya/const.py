@@ -354,6 +354,8 @@ class DeviceCategory(StrEnum):
 
     https://developer.tuya.com/en/docs/iot/categoryqn?id=Kaiuz18kih0sm
     """
+    QT = "qt"
+    """Domestic hot water heat pump"""
     RQBJ = "rqbj"
     """Gas alarm
 
@@ -605,6 +607,7 @@ class DPCode(StrEnum):
     """
 
     ADD_ELE = "add_ele"  # energy
+    AIR_PURGE = "air_purge"  # Air purge
     AIR_QUALITY = "air_quality"
     AIR_QUALITY_INDEX = "air_quality_index"
     ALARM_DELAY_TIME = "alarm_delay_time"
@@ -616,12 +619,16 @@ class DPCode(StrEnum):
     ALARM_VOLUME = "alarm_volume"  # Alarm volume
     ANGLE_HORIZONTAL = "angle_horizontal"
     ANGLE_VERTICAL = "angle_vertical"
+    AMBIENT_TEMP = "ambient_temp"  # Ambient temperature
     ANION = "anion"  # Ionizer unit
     ARM_DOWN_PERCENT = "arm_down_percent"
     ARM_UP_PERCENT = "arm_up_percent"
     ATMOSPHERIC_PRESSTURE = "atmospheric_pressture"  # Typo is in Tuya API
     AUTO_CLEAN = "auto_clean"
     BACKUP_RESERVE = "backup_reserve"
+    BLOCK_OUT_TIME_SET_END = "block_out_time_set_end"  # Block out end hour
+    BLOCK_OUT_TIME_SET_START = "block_out_time_set_start"  # Block out start hour
+    BOOST_HOURS = "boost_hours"  # Boost hours
     BASIC_ANTI_FLICKER = "basic_anti_flicker"
     BASIC_DEVICE_VOLUME = "basic_device_volume"
     BASIC_FLIP = "basic_flip"
@@ -672,6 +679,8 @@ class DPCode(StrEnum):
     COLOUR_DATA = "colour_data"  # Colored light mode
     COLOUR_DATA_HSV = "colour_data_hsv"  # Colored light mode
     COLOUR_DATA_V2 = "colour_data_v2"  # Colored light mode
+    COMPRESSOR_SPEED = "compressor_speed"  # Compressor speed
+    COMPRESSOR_TOTAL_TIME = "compressor_total_time"  # Compressor total hours
     CONCENTRATION_SET = "concentration_set"  # Concentration setting
     CONTROL = "control"
     CONTROL_2 = "control_2"
@@ -710,7 +719,9 @@ class DPCode(StrEnum):
     DEHUMIDITY_SET_VALUE = "dehumidify_set_value"
     DELAY_CLEAN_TIME = "delay_clean_time"
     DELAY_SET = "delay_set"
+    DEFROSTING_TOTAL_TIME = "defrosting_total_time"  # Defrosting total hours
     DEW_POINT_TEMP = "dew_point_temp"
+    DISCHARGE_TEMP = "discharge_temp"  # Discharge temperature
     DISINFECTION = "disinfection"
     DO_NOT_DISTURB = "do_not_disturb"
     DOORBELL_PIC = "doorbell_pic"
@@ -720,7 +731,13 @@ class DPCode(StrEnum):
     DUSTER_CLOTH = "duster_cloth"
     ECO2 = "eco2"
     EDGE_BRUSH = "edge_brush"
+    ELECTRICITY_CONSUMPTION_1 = "electricity_consumption_1"  # Normal consumption
+    ELECTRICITY_CONSUMPTION_2 = "electricity_consumption_2"  # Defrost consumption
+    ELECTRICITY_CONSUMPTION_3 = "electricity_consumption_3"  # Anti-freeze consumption
     ELECTRICITY_LEFT = "electricity_left"
+    ERROR_CODE = "error_code"  # Error code
+    ESTIMATED_HOT_WATER = "estimated_hot_water"  # Estimated hot water
+    EVAPORATOR_TEMP = "evaporator_temp"  # Evaporator temperature
     EXCRETION_TIME_DAY = "excretion_time_day"
     EXCRETION_TIMES_DAY = "excretion_times_day"
     FACTORY_RESET = "factory_reset"
@@ -733,9 +750,11 @@ class DPCode(StrEnum):
     FAN_SPEED_ENUM = "fan_speed_enum"  # Speed mode
     FAN_SPEED_PERCENT = "fan_speed_percent"  # Stepless speed
     FAN_SWITCH = "fan_switch"
+    FAN_MOTOR_SPEED = "fan_motor_speed"  # Fan motor speed
     FAN_VERTICAL = "fan_vertical"  # Vertical swing flap angle
     FAR_DETECTION = "far_detection"
     FAULT = "fault"
+    FREEZE_TOTAL_TIME = "freeze_total_time"  # Anti-freeze total hours
     FEED_REPORT = "feed_report"
     FEED_STATE = "feed_state"
     FEEDIN_POWER_LIMIT_ENABLE = "feedin_power_limit_enable"
@@ -752,6 +771,9 @@ class DPCode(StrEnum):
     GAS_SENSOR_STATUS = "gas_sensor_status"
     GAS_SENSOR_VALUE = "gas_sensor_value"
     HEAT_INDEX = "heat_index"
+    HEAT_SET = "heat_set"  # Heat set (heating enabled)
+    HEATING_UP_TOTAL_TIME = "heating_up_total_time"  # Heating total hours
+    HEATUP = "heatup"  # Boost / heat up
     HUMIDIFIER = "humidifier"  # Humidification
     HUMIDITY = "humidity"  # Humidity
     HUMIDITY_CURRENT = "humidity_current"  # Current humidity
@@ -762,6 +784,8 @@ class DPCode(StrEnum):
     HUMIDITY_OUTDOOR_3 = "humidity_outdoor_3"  # Outdoor humidity
     HUMIDITY_SET = "humidity_set"  # Humidity setting
     HUMIDITY_VALUE = "humidity_value"  # Humidity
+    INLET_TEMP = "inlet_temp"  # Inlet temperature
+    INPUT_CURRENT = "input_current"  # Input current
     INSTALLATION_HEIGHT = "installation_height"
     INVERTER_OUTPUT_POWER = "inverter_output_power"
     IPC_WORK_MODE = "ipc_work_mode"
@@ -780,6 +804,7 @@ class DPCode(StrEnum):
     LIQUID_STATE = "liquid_state"
     LOCK = "lock"  # Lock / Child lock
     MACH_OPERATE = "mach_operate"
+    MANUAL_AUTO = "manual_auto"  # Manual/auto mode
     MANUAL_CLEAN = "manual_clean"
     MANUAL_FEED = "manual_feed"
     MASTER_MODE = "master_mode"  # alarm mode
@@ -796,7 +821,10 @@ class DPCode(StrEnum):
     MOVEMENT_DETECT_PIC = "movement_detect_pic"
     MUFFLING = "muffling"  # Muffling
     NEAR_DETECTION = "near_detection"
+    NUM_COMPRESSOR_STARTS = "num_compressor_starts"  # Compressor start count
+    OPERATION_STATUS = "operation_status"  # Operation status
     OPPOSITE = "opposite"
+    OUTLET_TEMP = "outlet_temp"  # Outlet temperature
     OUTPUT_POWER_LIMIT = "output_power_limit"
     OXYGEN = "oxygen"  # Oxygen bar
     PAUSE = "pause"
@@ -869,6 +897,7 @@ class DPCode(StrEnum):
     STATUS = "status"
     STERILIZATION = "sterilization"  # Sterilization
     SUCTION = "suction"
+    SUCTION_TEMP = "suction_temp"  # Suction temperature
     SUPPLY_FREQUENCY = "supply_frequency"
     SWING = "swing"  # Swing mode
     SWITCH = "switch"  # Switch
@@ -914,6 +943,7 @@ class DPCode(StrEnum):
     SWITCH_USB6 = "switch_usb6"  # USB 6
     SWITCH_VERTICAL = "switch_vertical"  # Vertical swing flap switch
     SWITCH_VOICE = "switch_voice"  # Voice switch
+    TANK_TEMP = "tank_temp"  # Tank temperature
     TARGET_DIS_CLOSEST = "target_dis_closest"  # Closest target distance
     TDS_IN = "tds_in"  # Total dissolved solids
     TEMP = "temp"  # Temperature setting
@@ -976,6 +1006,7 @@ class DPCode(StrEnum):
     WATER = "water"
     WATER_LEVEL = "water_level"
     WATER_RESET = "water_reset"  # Resetting of water usage days
+    WATER_PUMP_SPEED = "water_pump_speed"  # Water pump speed
     WATER_SET = "water_set"  # Water level
     WATER_TIME = "water_time"  # Water usage duration
     WATERSENSOR_STATE = "watersensor_state"

@@ -1,0 +1,387 @@
+{
+  "endpoint": "https://apigw.tuyaeu.com",
+  "mqtt_connected": true,
+  "disabled_by": null,
+  "disabled_polling": false,
+  "name": "Hot Water Heater",
+  "category": "qt",
+  "product_id": "ssqd7htb3tbhxqvk",
+  "product_name": "DHW HP",
+  "online": true,
+  "sub": false,
+  "time_zone": "+11:00",
+  "active_time": "2025-02-13T16:33:11+00:00",
+  "create_time": "2024-08-31T10:42:46+00:00",
+  "update_time": "2025-02-15T09:32:34+00:00",
+  "function": {
+    "heatup": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "air_purge": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "heat_set": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "manual_auto": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "clock_synchronization": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "clock_setting": {
+      "type": "Integer",
+      "value": {
+        "unit": "min",
+        "min": 0,
+        "max": 1439,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "block_out_time_set_start": {
+      "type": "Integer",
+      "value": {
+        "unit": "",
+        "min": 0,
+        "max": 23,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "block_out_time_set_end": {
+      "type": "Integer",
+      "value": {
+        "unit": "",
+        "min": 0,
+        "max": 23,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "boost_hours": {
+      "type": "Integer",
+      "value": {
+        "unit": "",
+        "min": 0,
+        "max": 9,
+        "scale": 0,
+        "step": 1
+      }
+    }
+  },
+  "status_range": {
+    "heatup": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "air_purge": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "heat_set": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "manual_auto": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "clock_synchronization": {
+      "type": "Boolean",
+      "value": {}
+    },
+    "clock_setting": {
+      "type": "Integer",
+      "value": {
+        "unit": "min",
+        "min": 0,
+        "max": 1439,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "block_out_time_set_start": {
+      "type": "Integer",
+      "value": {
+        "unit": "",
+        "min": 0,
+        "max": 23,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "block_out_time_set_end": {
+      "type": "Integer",
+      "value": {
+        "unit": "",
+        "min": 0,
+        "max": 23,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "error_code": {
+      "type": "String",
+      "value": {
+        "maxlen": 255
+      }
+    },
+    "operation_status": {
+      "type": "String",
+      "value": {
+        "maxlen": 255
+      }
+    },
+    "tank_temp": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": -10,
+        "max": 100,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "outlet_temp": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": -10,
+        "max": 100,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "inlet_temp": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": -40,
+        "max": 100,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "discharge_temp": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": -10,
+        "max": 150,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "suction_temp": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": -40,
+        "max": 100,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "evaporator_temp": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": -40,
+        "max": 100,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "ambient_temp": {
+      "type": "Integer",
+      "value": {
+        "unit": "\u2103",
+        "min": -40,
+        "max": 60,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "compressor_speed": {
+      "type": "Integer",
+      "value": {
+        "unit": "rpm",
+        "min": 0,
+        "max": 10000,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "water_pump_speed": {
+      "type": "Integer",
+      "value": {
+        "unit": "rpm",
+        "min": 0,
+        "max": 5000,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "fan_motor_speed": {
+      "type": "Integer",
+      "value": {
+        "unit": "rpm",
+        "min": 0,
+        "max": 5000,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "compressor_total_time": {
+      "type": "Integer",
+      "value": {
+        "unit": "h",
+        "min": 0,
+        "max": 999999,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "num_compressor_starts": {
+      "type": "Integer",
+      "value": {
+        "unit": "",
+        "min": 0,
+        "max": 999999,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "input_current": {
+      "type": "Integer",
+      "value": {
+        "unit": "A",
+        "min": 0,
+        "max": 100,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "heating_up_total_time": {
+      "type": "Integer",
+      "value": {
+        "unit": "h",
+        "min": 0,
+        "max": 999999,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "defrosting_total_time": {
+      "type": "Integer",
+      "value": {
+        "unit": "h",
+        "min": 0,
+        "max": 999999,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "freeze_total_time": {
+      "type": "Integer",
+      "value": {
+        "unit": "h",
+        "min": 0,
+        "max": 999999,
+        "scale": 0,
+        "step": 1
+      }
+    },
+    "electricity_consumption_1": {
+      "type": "Integer",
+      "value": {
+        "unit": "kWh",
+        "min": 0,
+        "max": 999999,
+        "scale": 1,
+        "step": 1
+      }
+    },
+    "electricity_consumption_2": {
+      "type": "Integer",
+      "value": {
+        "unit": "kWh",
+        "min": 0,
+        "max": 999999,
+        "scale": 1,
+        "step": 1
+      }
+    },
+    "electricity_consumption_3": {
+      "type": "Integer",
+      "value": {
+        "unit": "kWh",
+        "min": 0,
+        "max": 999999,
+        "scale": 1,
+        "step": 1
+      }
+    },
+    "estimated_hot_water": {
+      "type": "Integer",
+      "value": {
+        "unit": "L",
+        "min": 0,
+        "max": 9999,
+        "scale": 1,
+        "step": 1
+      }
+    },
+    "boost_hours": {
+      "type": "Integer",
+      "value": {
+        "unit": "",
+        "min": 0,
+        "max": 9,
+        "scale": 0,
+        "step": 1
+      }
+    }
+  },
+  "status": {
+    "heatup": false,
+    "air_purge": false,
+    "heat_set": true,
+    "manual_auto": false,
+    "clock_synchronization": true,
+    "clock_setting": 729,
+    "block_out_time_set_start": 0,
+    "block_out_time_set_end": 0,
+    "error_code": "--",
+    "operation_status": "Working",
+    "tank_temp": 64,
+    "outlet_temp": 63,
+    "inlet_temp": 25,
+    "discharge_temp": 79,
+    "suction_temp": 24,
+    "evaporator_temp": 14,
+    "ambient_temp": 24,
+    "compressor_speed": 2520,
+    "water_pump_speed": 1430,
+    "fan_motor_speed": 440,
+    "compressor_total_time": 2623,
+    "num_compressor_starts": 884,
+    "input_current": 4,
+    "heating_up_total_time": 2590,
+    "defrosting_total_time": 28,
+    "freeze_total_time": 0,
+    "electricity_consumption_1": 27549,
+    "electricity_consumption_2": 0,
+    "electricity_consumption_3": 0,
+    "estimated_hot_water": 967,
+    "boost_hours": 2
+  },
+  "set_up": true,
+  "support_local": true
+}

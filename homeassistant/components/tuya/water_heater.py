@@ -37,10 +37,25 @@ from .models import (
 class TuyaWaterHeaterEntityDescription(WaterHeaterEntityDescription):
     """Describe a Tuya water heater entity."""
 
+    current_temperature_dpcodes: DPCode | tuple[DPCode, ...] = (
+        DPCode.TEMP_CURRENT,
+        DPCode.UPPER_TEMP,
+    )
+    target_temperature_dpcode: DPCode | None = DPCode.TEMP_SET
+    switch_dpcode: DPCode = DPCode.SWITCH
+    mode_dpcode: DPCode | None = DPCode.MODE
+
 
 WATER_HEATER_DESCRIPTIONS: dict[
     DeviceCategory, TuyaWaterHeaterEntityDescription
 ] = {
+    DeviceCategory.QT: TuyaWaterHeaterEntityDescription(
+        key="qt",
+        current_temperature_dpcodes=DPCode.TANK_TEMP,
+        target_temperature_dpcode=None,
+        switch_dpcode=DPCode.HEAT_SET,
+        mode_dpcode=None,
+    ),
     DeviceCategory.RS: TuyaWaterHeaterEntityDescription(
         key="rs",
     ),
@@ -109,16 +124,24 @@ class TuyaWaterHeaterEntity(TuyaEntity, WaterHeaterEntity):
 
         # Temperature wrappers
         self._current_temperature = DPCodeIntegerWrapper.find_dpcode(
-            device, (DPCode.TEMP_CURRENT, DPCode.UPPER_TEMP)
+            device, description.current_temperature_dpcodes
         )
-        self._set_temperature = DPCodeIntegerWrapper.find_dpcode(
-            device, DPCode.TEMP_SET, prefer_function=True
+        self._set_temperature = (
+            DPCodeIntegerWrapper.find_dpcode(
+                device, description.target_temperature_dpcode, prefer_function=True
+            )
+            if description.target_temperature_dpcode
+            else None
         )
         self._switch_wrapper = DPCodeBooleanWrapper.find_dpcode(
-            device, DPCode.SWITCH, prefer_function=True
+            device, description.switch_dpcode, prefer_function=True
         )
-        self._mode_wrapper = DPCodeEnumWrapper.find_dpcode(
-            device, DPCode.MODE, prefer_function=True
+        self._mode_wrapper = (
+            DPCodeEnumWrapper.find_dpcode(
+                device, description.mode_dpcode, prefer_function=True
+            )
+            if description.mode_dpcode
+            else None
         )
 
         # Determine temperature unit
