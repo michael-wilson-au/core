@@ -292,6 +292,24 @@ NUMBERS: dict[DeviceCategory, tuple[TuyaNumberEntityDescription, ...]] = {
             entity_category=EntityCategory.CONFIG,
         ),
     ),
+    DeviceCategory.RS: (
+        TuyaNumberEntityDescription(
+            key=DPCode.BLOCK_OUT_TIME_SET_END,
+            translation_key="block_out_end_hour",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        TuyaNumberEntityDescription(
+            key=DPCode.BLOCK_OUT_TIME_SET_START,
+            translation_key="block_out_start_hour",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        TuyaNumberEntityDescription(
+            key=DPCode.BOOST_HOURS,
+            translation_key="boost_duration",
+            device_class=NumberDeviceClass.DURATION,
+            entity_category=EntityCategory.CONFIG,
+        ),
+    ),
     DeviceCategory.SD: (
         TuyaNumberEntityDescription(
             key=DPCode.VOLUME_SET,

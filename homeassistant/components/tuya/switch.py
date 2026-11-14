@@ -691,6 +691,26 @@ SWITCHES: dict[DeviceCategory, tuple[TuyaSwitchEntityDescription, ...]] = {
             device_class=SwitchDeviceClass.OUTLET,
         ),
     ),
+    DeviceCategory.RS: (
+        TuyaSwitchEntityDescription(
+            key=DPCode.AIR_PURGE,
+            translation_key="air_purge",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        TuyaSwitchEntityDescription(
+            key=DPCode.HEAT_SET,
+            translation_key="heating",
+        ),
+        TuyaSwitchEntityDescription(
+            key=DPCode.HEATUP,
+            translation_key="boost",
+        ),
+        TuyaSwitchEntityDescription(
+            key=DPCode.MANUAL_AUTO,
+            translation_key="manual_mode",
+            entity_category=EntityCategory.CONFIG,
+        ),
+    ),
     DeviceCategory.SD: (
         TuyaSwitchEntityDescription(
             key=DPCode.SWITCH_DISTURB,

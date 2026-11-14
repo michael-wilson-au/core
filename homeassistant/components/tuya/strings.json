@@ -277,6 +277,15 @@
       "battery_backup_reserve": {
         "name": "Battery backup reserve"
       },
+      "block_out_end_hour": {
+        "name": "Block-out end hour"
+      },
+      "block_out_start_hour": {
+        "name": "Block-out start hour"
+      },
+      "boost_duration": {
+        "name": "Boost duration"
+      },
       "charging_current": {
         "name": "Charging current"
       },
@@ -820,8 +829,17 @@
       "coil_temperature": {
         "name": "Coil temperature"
       },
+      "compressor_speed": {
+        "name": "Compressor speed"
+      },
+      "compressor_starts": {
+        "name": "Compressor starts"
+      },
       "compressor_strength": {
         "name": "Compressor strength"
+      },
+      "compressor_total_time": {
+        "name": "Compressor total time"
       },
       "concentration_carbon_dioxide": {
         "name": "Concentration of carbon dioxide"
@@ -835,11 +853,20 @@
       "current_temperature": {
         "name": "Current temperature"
       },
+      "defrosting_energy": {
+        "name": "Defrosting energy"
+      },
+      "defrosting_total_time": {
+        "name": "Defrosting total time"
+      },
       "depth": {
         "name": "Depth"
       },
       "dew_point_temperature": {
         "name": "Dew point"
+      },
+      "discharge_temperature": {
+        "name": "Discharge temperature"
       },
       "duster_cloth_life": {
         "name": "Duster cloth lifetime"
@@ -847,11 +874,20 @@
       "energy_today": {
         "name": "Energy today"
       },
+      "estimated_hot_water": {
+        "name": "Estimated hot water"
+      },
+      "evaporator_temperature": {
+        "name": "Evaporator temperature"
+      },
       "excretion_time_day": {
         "name": "Excretion duration"
       },
       "excretion_times_day": {
         "name": "Excretion times (day)"
+      },
+      "fan_speed": {
+        "name": "Fan speed"
       },
       "feels_like_temperature": {
         "name": "Feels like"
@@ -879,6 +915,12 @@
       "formaldehyde": {
         "name": "[%key:component::tuya::entity::binary_sensor::formaldehyde::name%]"
       },
+      "freeze_protection_energy": {
+        "name": "Freeze protection energy"
+      },
+      "freeze_protection_total_time": {
+        "name": "Freeze protection total time"
+      },
       "gas": {
         "name": "Gas"
       },
@@ -887,6 +929,12 @@
       },
       "heat_index_temperature": {
         "name": "Heat index"
+      },
+      "heating_energy": {
+        "name": "Heating energy"
+      },
+      "heating_total_time": {
+        "name": "Heating total time"
       },
       "humidity": {
         "name": "[%key:component::sensor::entity_component::humidity::name%]"
@@ -902,6 +950,9 @@
       },
       "indexed_temperature_external": {
         "name": "Probe temperature channel {index}"
+      },
+      "inlet_temperature": {
+        "name": "Inlet temperature"
       },
       "inverter_output_power": {
         "name": "Inverter output power"
@@ -979,6 +1030,9 @@
           "standby": "[%key:common::state::standby%]",
           "work": "Working"
         }
+      },
+      "outlet_temperature": {
+        "name": "Outlet temperature"
       },
       "outside_temperature": {
         "name": "Outside temperature"
@@ -1099,6 +1153,9 @@
       "status": {
         "name": "Status"
       },
+      "suction_temperature": {
+        "name": "Suction temperature"
+      },
       "supply_frequency": {
         "name": "Supply frequency"
       },
@@ -1156,6 +1213,15 @@
       "voltage": {
         "name": "[%key:component::sensor::entity_component::voltage::name%]"
       },
+      "water_heater_status": {
+        "name": "[%key:component::tuya::entity::sensor::status::name%]",
+        "state": {
+          "air_purging": "Air purging",
+          "freeze_protection": "Freeze protection",
+          "standby": "[%key:common::state::standby%]",
+          "working": "Heating"
+        }
+      },
       "water_level": {
         "name": "Water level"
       },
@@ -1169,6 +1235,9 @@
       },
       "water_once": {
         "name": "Session water usage"
+      },
+      "water_pump_speed": {
+        "name": "Water pump speed"
       },
       "water_time": {
         "name": "Water usage duration"
@@ -1189,6 +1258,9 @@
       }
     },
     "switch": {
+      "air_purge": {
+        "name": "Air purge"
+      },
       "alarm_push_notifications": {
         "name": "Alarm push notifications"
       },
@@ -1206,6 +1278,9 @@
       },
       "battery_lock": {
         "name": "Battery lock"
+      },
+      "boost": {
+        "name": "Boost"
       },
       "child_lock": {
         "name": "Child lock"
@@ -1240,6 +1315,9 @@
       "heat_preservation": {
         "name": "Heat preservation"
       },
+      "heating": {
+        "name": "Heating"
+      },
       "humidification": {
         "name": "Humidification"
       },
@@ -1257,6 +1335,9 @@
       },
       "keypad_sound": {
         "name": "Keypad sound"
+      },
+      "manual_mode": {
+        "name": "Manual mode"
       },
       "motion_alarm": {
         "name": "Motion alarm"
